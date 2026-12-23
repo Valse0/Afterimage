@@ -1,0 +1,23 @@
+{
+  "name": "afterimage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Isometric 3D environmental puzzle adventure combining time echoes and manipulable shadows.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "verify-levels": "tsx scripts/verify-levels.ts"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.172.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

@@ -21,6 +21,19 @@ Teach each mechanic separately before combining them.
 ## Monetization direction
 First 10 levels free; one-time IAP unlocks the full game. Optional rewarded ads provide layered hints only. No forced interstitial ads or energy monetization.
 
+## Playable Vertical Slice (Web / Three.js)
+The repository contains a playable 3D isometric vertical slice with **15 solver-verified chambers** across 3 regions (*Delay Temple*, *Shadow Observatory*, and *Twilight Sanctum*) and P0 localization (`tr`, `en`, `es-419`).
+
+```bash
+npm install
+npm run dev            # Start local dev server (http://localhost:5173)
+npm run verify-levels  # Verify all 15 chambers with the automated BFS solver
+npm run build          # Typecheck and build production bundle to dist/
+```
+
 ## Documentation
 - [Game Design Document](docs/GDD.md)
+- [Development Roadmap](docs/ROADMAP.md)
 - [Localization Plan](docs/LOCALIZATION.md)
+- [Technical Decisions](docs/TECH_DECISIONS.md)
+- [Current Checkpoint](docs/CHECKPOINT.md)
